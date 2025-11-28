@@ -1,3 +1,4 @@
+import { describe, test, expect } from '@jest/globals';
 import { Triangle } from '../src/entities/Triangle';
 import { Point } from '../src/entities/Point';
 import { TriangleService } from '../src/services/TriangleService';

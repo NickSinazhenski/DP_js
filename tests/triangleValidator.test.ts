@@ -1,3 +1,4 @@
+import { describe, test, expect } from '@jest/globals';
 import { Point } from '../src/entities/Point';
 import { Triangle } from '../src/entities/Triangle';
 import { TriangleValidator } from '../src/validators/TriangleValidator';
