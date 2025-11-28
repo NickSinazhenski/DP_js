@@ -1,3 +1,4 @@
+import { describe, test, expect } from '@jest/globals';
 import { FileParser } from '../src/utils/FileParser';
 import { ParseException } from '../src/exceptions/ParseException';
 
